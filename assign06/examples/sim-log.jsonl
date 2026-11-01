@@ -1,0 +1,527 @@
+{"ts":1793503366219,"node":"n0","peer":null,"object":null,"event":"started","detail":{"listen":"127.0.0.1:58559"}}
+{"ts":1793503366219,"node":"n1","peer":null,"object":null,"event":"started","detail":{"listen":"127.0.0.1:58560"}}
+{"ts":1793503366219,"node":"n2","peer":null,"object":null,"event":"started","detail":{"listen":"127.0.0.1:58561"}}
+{"ts":1793503366219,"node":"n3","peer":null,"object":null,"event":"started","detail":{"listen":"127.0.0.1:58562"}}
+{"ts":1793503366219,"node":"n4","peer":null,"object":null,"event":"started","detail":{"listen":"127.0.0.1:58563"}}
+{"ts":1793503366233,"node":"n4","peer":"n0","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58559","peers":1,"remote":"127.0.0.1:58559"}}
+{"ts":1793503366233,"node":"n3","peer":"n0","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58559","peers":1,"remote":"127.0.0.1:58559"}}
+{"ts":1793503366233,"node":"n1","peer":"n0","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58559","peers":1,"remote":"127.0.0.1:58559"}}
+{"ts":1793503366233,"node":"n2","peer":"n0","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58559","peers":1,"remote":"127.0.0.1:58559"}}
+{"ts":1793503366243,"node":"n0","peer":"n3","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58562","peers":1,"remote":"127.0.0.1:58567"}}
+{"ts":1793503366253,"node":"n0","peer":"n1","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58560","peers":2,"remote":"127.0.0.1:58565"}}
+{"ts":1793503366254,"node":"n0","peer":"n3","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366254,"node":"n3","peer":"n0","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366262,"node":"n0","peer":"n4","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58563","peers":3,"remote":"127.0.0.1:58564"}}
+{"ts":1793503366263,"node":"n1","peer":"n0","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366264,"node":"n0","peer":"n1","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366266,"node":"n3","peer":"n0","object":null,"event":"addr_received","detail":{"known":2,"new":1}}
+{"ts":1793503366272,"node":"n0","peer":"n2","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58561","peers":4,"remote":"127.0.0.1:58566"}}
+{"ts":1793503366274,"node":"n0","peer":"n4","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366274,"node":"n4","peer":"n0","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366275,"node":"n0","peer":"n3","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366275,"node":"n1","peer":"n0","object":null,"event":"addr_received","detail":{"known":3,"new":2}}
+{"ts":1793503366283,"node":"n0","peer":"n2","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366283,"node":"n2","peer":"n0","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366285,"node":"n4","peer":"n0","object":null,"event":"addr_received","detail":{"known":4,"new":3}}
+{"ts":1793503366296,"node":"n2","peer":"n0","object":null,"event":"addr_received","detail":{"known":4,"new":3}}
+{"ts":1793503366296,"node":"n0","peer":"n1","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366316,"node":"n0","peer":"n4","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366336,"node":"n0","peer":"n2","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366542,"node":"n1","peer":"n3","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58562","peers":2,"remote":"127.0.0.1:58573"}}
+{"ts":1793503366542,"node":"n4","peer":"n3","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58562","peers":2,"remote":"127.0.0.1:58562"}}
+{"ts":1793503366542,"node":"n2","peer":"n3","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58562","peers":2,"remote":"127.0.0.1:58562"}}
+{"ts":1793503366542,"node":"n1","peer":"n3","object":null,"event":"connection_refused","detail":{"reason":"duplicate connection"}}
+{"ts":1793503366552,"node":"n4","peer":"n1","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58560","peers":3,"remote":"127.0.0.1:58575"}}
+{"ts":1793503366552,"node":"n3","peer":"n1","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58560","peers":2,"remote":"127.0.0.1:58560"}}
+{"ts":1793503366552,"node":"n2","peer":"n1","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58560","peers":3,"remote":"127.0.0.1:58560"}}
+{"ts":1793503366552,"node":"n4","peer":"n1","object":null,"event":"connection_refused","detail":{"reason":"duplicate connection"}}
+{"ts":1793503366552,"node":"n3","peer":"n1","object":null,"event":"connection_refused","detail":{"reason":"duplicate connection"}}
+{"ts":1793503366563,"node":"n3","peer":"n4","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58563","peers":3,"remote":"127.0.0.1:58568"}}
+{"ts":1793503366563,"node":"n2","peer":"n4","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58563","peers":4,"remote":"127.0.0.1:58571"}}
+{"ts":1793503366563,"node":"n1","peer":"n4","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58563","peers":3,"remote":"127.0.0.1:58563"}}
+{"ts":1793503366563,"node":"n2","peer":"n4","object":null,"event":"connection_refused","detail":{"reason":"duplicate connection"}}
+{"ts":1793503366563,"node":"n1","peer":"n4","object":null,"event":"connection_refused","detail":{"reason":"duplicate connection"}}
+{"ts":1793503366573,"node":"n1","peer":"n2","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58561","peers":4,"remote":"127.0.0.1:58574"}}
+{"ts":1793503366573,"node":"n4","peer":"n2","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58561","peers":4,"remote":"127.0.0.1:58561"}}
+{"ts":1793503366573,"node":"n3","peer":"n2","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58561","peers":4,"remote":"127.0.0.1:58569"}}
+{"ts":1793503366573,"node":"n4","peer":"n2","object":null,"event":"connection_refused","detail":{"reason":"duplicate connection"}}
+{"ts":1793503366573,"node":"n3","peer":"n1","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366573,"node":"n1","peer":"n3","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366585,"node":"n4","peer":"n3","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366585,"node":"n3","peer":"n4","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366587,"node":"n3","peer":null,"object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503366587,"node":"n3","peer":"n4","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366587,"node":"n3","peer":"n0","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366587,"node":"n3","peer":"n1","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366587,"node":"n3","peer":"n2","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366595,"node":"n1","peer":"n3","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366595,"node":"n4","peer":"n1","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366595,"node":"n3","peer":"n2","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366595,"node":"n2","peer":"n3","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366595,"node":"n1","peer":"n4","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366604,"node":"n3","peer":"n1","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366604,"node":"n2","peer":"n1","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366604,"node":"n1","peer":"n2","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366606,"node":"n4","peer":"n3","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366609,"node":"n4","peer":"n3","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503366609,"node":"n0","peer":"n3","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503366609,"node":"n1","peer":"n3","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503366609,"node":"n2","peer":"n3","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503366615,"node":"n2","peer":"n4","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366615,"node":"n4","peer":"n2","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503366616,"node":"n2","peer":"n3","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366627,"node":"n4","peer":"n1","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366627,"node":"n3","peer":"n4","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366637,"node":"n2","peer":"n1","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366637,"node":"n1","peer":"n4","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366640,"node":"n0","peer":"n3","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503366640,"node":"n0","peer":"n2","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366640,"node":"n0","peer":"n4","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366640,"node":"n0","peer":"n1","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366647,"node":"n3","peer":"n2","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366657,"node":"n2","peer":"n4","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366657,"node":"n1","peer":"n2","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366662,"node":"n1","peer":"n3","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503366662,"node":"n1","peer":"n4","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366662,"node":"n1","peer":"n2","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366666,"node":"n4","peer":"n2","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503366672,"node":"n4","peer":"n3","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503366672,"node":"n4","peer":"n1","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366672,"node":"n4","peer":"n2","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366683,"node":"n2","peer":"n3","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503366683,"node":"n2","peer":"n1","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366683,"node":"n2","peer":"n4","object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"inv_sent","detail":{}}
+{"ts":1793503366692,"node":"n0","peer":null,"object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"mined","detail":{"attempts":7118,"fees":20,"height":1,"txs":2}}
+{"ts":1793503366692,"node":"n0","peer":null,"object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"block_accepted","detail":{"height":1,"outcome":"extended","tip_height":1,"txs":2}}
+{"ts":1793503366692,"node":"n0","peer":null,"object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"mempool_removed","detail":{"reason":"transaction fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926 was already applied"}}
+{"ts":1793503366692,"node":"n0","peer":"n3","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366692,"node":"n0","peer":"n2","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366692,"node":"n0","peer":"n4","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366692,"node":"n0","peer":"n1","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366703,"node":"n4","peer":"n0","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503366703,"node":"n1","peer":"n0","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503366703,"node":"n3","peer":"n0","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503366703,"node":"n2","peer":"n0","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503366738,"node":"n3","peer":"n0","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"block_accepted","detail":{"height":1,"outcome":"extended","tip_height":1,"txs":2}}
+{"ts":1793503366738,"node":"n3","peer":null,"object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"mempool_removed","detail":{"reason":"transaction fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926 was already applied"}}
+{"ts":1793503366738,"node":"n3","peer":"n4","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366738,"node":"n3","peer":"n1","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366738,"node":"n3","peer":"n2","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366747,"node":"n1","peer":"n0","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"block_accepted","detail":{"height":1,"outcome":"extended","tip_height":1,"txs":2}}
+{"ts":1793503366747,"node":"n1","peer":null,"object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"mempool_removed","detail":{"reason":"transaction fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926 was already applied"}}
+{"ts":1793503366747,"node":"n1","peer":"n4","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366747,"node":"n1","peer":"n2","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366747,"node":"n1","peer":"n3","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366756,"node":"n4","peer":"n0","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"block_accepted","detail":{"height":1,"outcome":"extended","tip_height":1,"txs":2}}
+{"ts":1793503366756,"node":"n4","peer":null,"object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"mempool_removed","detail":{"reason":"transaction fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926 was already applied"}}
+{"ts":1793503366756,"node":"n4","peer":"n1","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366756,"node":"n4","peer":"n2","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366756,"node":"n4","peer":"n3","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366768,"node":"n2","peer":"n0","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"block_accepted","detail":{"height":1,"outcome":"extended","tip_height":1,"txs":2}}
+{"ts":1793503366768,"node":"n2","peer":null,"object":"fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926","event":"mempool_removed","detail":{"reason":"transaction fef50c0929f34f7f7e4bc2cf2d856354aecc56624e7d350fe6cce08ee8f01926 was already applied"}}
+{"ts":1793503366768,"node":"n2","peer":"n1","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366769,"node":"n2","peer":"n4","object":"000dbdaa12022a0e9f500cc6f8b06454a60bd71143dbf77d246ccb1fbb63318b","event":"inv_sent","detail":{}}
+{"ts":1793503366797,"node":"n1","peer":"mallory","object":null,"event":"handshake_complete","detail":{"listen":"","peers":5,"remote":"127.0.0.1:58577"}}
+{"ts":1793503366829,"node":"n1","peer":"mallory","object":null,"event":"malformed_message","detail":{"bytes":9,"error":"malformed message: key must be a string at line 1 column 2"}}
+{"ts":1793503366829,"node":"n1","peer":"mallory","object":null,"event":"misbehavior","detail":{"points":20,"reason":"malformed message","score":20}}
+{"ts":1793503366829,"node":"n1","peer":"mallory","object":null,"event":"malformed_message","detail":{"bytes":9,"error":"malformed message: key must be a string at line 1 column 2"}}
+{"ts":1793503366829,"node":"n1","peer":"mallory","object":null,"event":"misbehavior","detail":{"points":20,"reason":"malformed message","score":40}}
+{"ts":1793503366829,"node":"n1","peer":"mallory","object":null,"event":"malformed_message","detail":{"bytes":9,"error":"malformed message: key must be a string at line 1 column 2"}}
+{"ts":1793503366829,"node":"n1","peer":"mallory","object":null,"event":"misbehavior","detail":{"points":20,"reason":"malformed message","score":60}}
+{"ts":1793503366881,"node":"n1","peer":"mallory","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":70}}
+{"ts":1793503366933,"node":"n1","peer":"mallory","object":"4db216853a75b232e41d1de92ea281b865f40b5ab43d650257d107a13ef7ebbc","event":"block_rejected","detail":{"reason":"header hash is above the declared target"}}
+{"ts":1793503366933,"node":"n1","peer":"mallory","object":null,"event":"misbehavior","detail":{"points":50,"reason":"invalid block","score":120}}
+{"ts":1793503366933,"node":"n1","peer":"mallory","object":null,"event":"peer_banned","detail":{"score":120,"secs":300}}
+{"ts":1793503366933,"node":"n1","peer":"mallory","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503366933,"node":"n1","peer":"mallory","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503366965,"node":"n1","peer":"mallory","object":null,"event":"connection_refused","detail":{"reason":"banned"}}
+{"ts":1793503366999,"node":"n1","peer":"flooder","object":null,"event":"handshake_complete","detail":{"listen":"","peers":5,"remote":"127.0.0.1:58579"}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":2}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":4}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":6}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":8}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":10}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":12}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":14}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":16}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":18}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":20}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":22}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":24}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":26}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":28}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":30}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":32}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":34}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":36}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":38}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":40}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":42}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":44}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":46}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":48}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":50}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":52}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":54}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":56}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":58}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":60}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":62}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":64}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":66}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":68}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":70}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":72}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":74}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":76}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":78}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":80}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":82}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":84}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":86}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":88}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":90}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":92}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":94}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":96}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":98}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"rate_limited","detail":{}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"misbehavior","detail":{"points":2,"reason":"rate limit exceeded","score":100}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"peer_banned","detail":{"score":100,"secs":300}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503367033,"node":"n1","peer":"flooder","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503367067,"node":"n1","peer":"bigframe","object":null,"event":"handshake_complete","detail":{"listen":"","peers":5,"remote":"127.0.0.1:58580"}}
+{"ts":1793503367099,"node":"n1","peer":"bigframe","object":null,"event":"malformed_frame","detail":{"declared_len":104857600,"max":2097152}}
+{"ts":1793503367099,"node":"n1","peer":"bigframe","object":null,"event":"misbehavior","detail":{"points":50,"reason":"oversized frame","score":50}}
+{"ts":1793503367099,"node":"n1","peer":"bigframe","object":null,"event":"peer_disconnected","detail":{"reason":"oversized frame (104857600 bytes); stream cannot be resynchronised"}}
+{"ts":1793503372134,"node":"n1","peer":null,"object":null,"event":"handshake_failed","detail":{"reason":"timeout","remote":"127.0.0.1:58581"}}
+{"ts":1793503372135,"node":"n1","peer":null,"object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372135,"node":"n1","peer":"n4","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372135,"node":"n1","peer":"n0","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372135,"node":"n1","peer":"n2","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372135,"node":"n1","peer":"n3","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372167,"node":"n3","peer":"n1","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503372167,"node":"n0","peer":"n1","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503372167,"node":"n4","peer":"n1","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503372167,"node":"n2","peer":"n1","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503372210,"node":"n0","peer":"n1","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372210,"node":"n0","peer":"n3","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372210,"node":"n0","peer":"n2","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372210,"node":"n0","peer":"n4","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372219,"node":"n3","peer":"n1","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372219,"node":"n3","peer":"n4","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372219,"node":"n3","peer":"n0","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372219,"node":"n3","peer":"n2","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372240,"node":"n4","peer":"n1","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372240,"node":"n4","peer":"n2","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372240,"node":"n4","peer":"n3","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372250,"node":"n2","peer":"n1","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372250,"node":"n2","peer":"n4","object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"inv_sent","detail":{}}
+{"ts":1793503372291,"node":"n1","peer":null,"object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"mined","detail":{"attempts":2803,"fees":10,"height":2,"txs":2}}
+{"ts":1793503372291,"node":"n1","peer":null,"object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"block_accepted","detail":{"height":2,"outcome":"extended","tip_height":2,"txs":2}}
+{"ts":1793503372291,"node":"n1","peer":null,"object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"mempool_removed","detail":{"reason":"transaction 159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5 was already applied"}}
+{"ts":1793503372291,"node":"n1","peer":"n4","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372291,"node":"n1","peer":"n0","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372291,"node":"n1","peer":"n2","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372291,"node":"n1","peer":"n3","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372323,"node":"n3","peer":"n1","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503372323,"node":"n0","peer":"n1","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503372323,"node":"n4","peer":"n1","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503372323,"node":"n2","peer":"n1","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503372367,"node":"n0","peer":"n1","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"block_accepted","detail":{"height":2,"outcome":"extended","tip_height":2,"txs":2}}
+{"ts":1793503372367,"node":"n0","peer":null,"object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"mempool_removed","detail":{"reason":"transaction 159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5 was already applied"}}
+{"ts":1793503372367,"node":"n0","peer":"n3","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372367,"node":"n0","peer":"n2","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372367,"node":"n0","peer":"n4","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372376,"node":"n3","peer":"n1","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"block_accepted","detail":{"height":2,"outcome":"extended","tip_height":2,"txs":2}}
+{"ts":1793503372376,"node":"n3","peer":null,"object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"mempool_removed","detail":{"reason":"transaction 159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5 was already applied"}}
+{"ts":1793503372376,"node":"n3","peer":"n4","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372376,"node":"n3","peer":"n0","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372376,"node":"n3","peer":"n2","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372397,"node":"n4","peer":"n1","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"block_accepted","detail":{"height":2,"outcome":"extended","tip_height":2,"txs":2}}
+{"ts":1793503372397,"node":"n4","peer":null,"object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"mempool_removed","detail":{"reason":"transaction 159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5 was already applied"}}
+{"ts":1793503372397,"node":"n4","peer":"n2","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372407,"node":"n2","peer":"n1","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"block_accepted","detail":{"height":2,"outcome":"extended","tip_height":2,"txs":2}}
+{"ts":1793503372407,"node":"n2","peer":null,"object":"159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5","event":"mempool_removed","detail":{"reason":"transaction 159b47582bf60bc321dc55db83d821e6e1345c22ec6aae531ba591ca003ddad5 was already applied"}}
+{"ts":1793503372407,"node":"n2","peer":"n4","object":"000a3cfa6e85e5d016f4709ba74e9d5e554b5c66d9aeb0a2be87e9b39cb9f860","event":"inv_sent","detail":{}}
+{"ts":1793503372447,"node":"n0","peer":null,"object":null,"event":"partition","detail":{"blocked":["n2","n3","n4"]}}
+{"ts":1793503372447,"node":"n0","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n0","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n0","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n1","peer":null,"object":null,"event":"partition","detail":{"blocked":["n2","n3","n4"]}}
+{"ts":1793503372447,"node":"n0","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503372447,"node":"n0","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503372447,"node":"n1","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n1","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n1","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n2","peer":null,"object":null,"event":"partition","detail":{"blocked":["n0","n1"]}}
+{"ts":1793503372447,"node":"n1","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503372447,"node":"n0","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503372447,"node":"n1","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503372447,"node":"n2","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n2","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n1","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503372447,"node":"n4","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}
+{"ts":1793503372447,"node":"n2","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}
+{"ts":1793503372447,"node":"n3","peer":null,"object":null,"event":"partition","detail":{"blocked":["n0","n1"]}}
+{"ts":1793503372447,"node":"n4","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}
+{"ts":1793503372447,"node":"n2","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503372447,"node":"n3","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n3","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503372447,"node":"n4","peer":null,"object":null,"event":"partition","detail":{"blocked":["n0","n1"]}}
+{"ts":1793503372447,"node":"n3","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}
+{"ts":1793503372447,"node":"n3","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}
+{"ts":1793503372447,"node":"n0","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372447,"node":"n0","peer":"n1","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503372459,"node":"n1","peer":"n0","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503372502,"node":"n1","peer":"n0","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372551,"node":"n0","peer":null,"object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"mined","detail":{"attempts":1230,"fees":15,"height":3,"txs":2}}
+{"ts":1793503372551,"node":"n0","peer":null,"object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"block_accepted","detail":{"height":3,"outcome":"extended","tip_height":3,"txs":2}}
+{"ts":1793503372551,"node":"n0","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"mempool_removed","detail":{"reason":"transaction 23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531 was already applied"}}
+{"ts":1793503372551,"node":"n0","peer":"n1","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"inv_sent","detail":{}}
+{"ts":1793503372563,"node":"n1","peer":"n0","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503372606,"node":"n1","peer":"n0","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"block_accepted","detail":{"height":3,"outcome":"extended","tip_height":3,"txs":2}}
+{"ts":1793503372606,"node":"n1","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"mempool_removed","detail":{"reason":"transaction 23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531 was already applied"}}
+{"ts":1793503372656,"node":"n2","peer":null,"object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372656,"node":"n2","peer":"n3","object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"inv_sent","detail":{}}
+{"ts":1793503372656,"node":"n2","peer":"n4","object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"inv_sent","detail":{}}
+{"ts":1793503372708,"node":"n3","peer":"n2","object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503372708,"node":"n4","peer":"n2","object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503372783,"node":"n3","peer":"n2","object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372783,"node":"n3","peer":"n4","object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"inv_sent","detail":{}}
+{"ts":1793503372802,"node":"n4","peer":"n2","object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503372802,"node":"n4","peer":"n3","object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"inv_sent","detail":{}}
+{"ts":1793503372815,"node":"n3","peer":null,"object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"mined","detail":{"attempts":13171,"fees":5,"height":3,"txs":2}}
+{"ts":1793503372815,"node":"n3","peer":null,"object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"block_accepted","detail":{"height":3,"outcome":"extended","tip_height":3,"txs":2}}
+{"ts":1793503372815,"node":"n3","peer":null,"object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"mempool_removed","detail":{"reason":"transaction 54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a was already applied"}}
+{"ts":1793503372815,"node":"n3","peer":"n4","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"inv_sent","detail":{}}
+{"ts":1793503372815,"node":"n3","peer":"n2","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"inv_sent","detail":{}}
+{"ts":1793503372837,"node":"n2","peer":"n3","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503372837,"node":"n4","peer":"n3","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503372901,"node":"n4","peer":"n3","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"block_accepted","detail":{"height":3,"outcome":"extended","tip_height":3,"txs":2}}
+{"ts":1793503372901,"node":"n4","peer":null,"object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"mempool_removed","detail":{"reason":"transaction 54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a was already applied"}}
+{"ts":1793503372901,"node":"n4","peer":"n2","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"inv_sent","detail":{}}
+{"ts":1793503372910,"node":"n2","peer":"n3","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"block_accepted","detail":{"height":3,"outcome":"extended","tip_height":3,"txs":2}}
+{"ts":1793503372910,"node":"n2","peer":null,"object":"54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a","event":"mempool_removed","detail":{"reason":"transaction 54c44d85df144406c63fc37123ce21b9d2d8a6df63490492f0af53c88603e50a was already applied"}}
+{"ts":1793503372910,"node":"n2","peer":"n4","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"inv_sent","detail":{}}
+{"ts":1793503372921,"node":"n4","peer":null,"object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"mined","detail":{"attempts":11790,"fees":0,"height":4,"txs":1}}
+{"ts":1793503372921,"node":"n4","peer":null,"object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"block_accepted","detail":{"height":4,"outcome":"extended","tip_height":4,"txs":1}}
+{"ts":1793503372921,"node":"n4","peer":"n2","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"inv_sent","detail":{}}
+{"ts":1793503372921,"node":"n4","peer":"n3","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"inv_sent","detail":{}}
+{"ts":1793503372962,"node":"n2","peer":"n4","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503372962,"node":"n3","peer":"n4","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503373026,"node":"n3","peer":"n4","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"block_accepted","detail":{"height":4,"outcome":"extended","tip_height":4,"txs":1}}
+{"ts":1793503373026,"node":"n3","peer":"n2","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"inv_sent","detail":{}}
+{"ts":1793503373057,"node":"n2","peer":"n4","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"block_accepted","detail":{"height":4,"outcome":"extended","tip_height":4,"txs":1}}
+{"ts":1793503373078,"node":"n0","peer":null,"object":null,"event":"heal","detail":{}}
+{"ts":1793503373078,"node":"n1","peer":null,"object":null,"event":"heal","detail":{}}
+{"ts":1793503373078,"node":"n2","peer":null,"object":null,"event":"heal","detail":{}}
+{"ts":1793503373078,"node":"n3","peer":null,"object":null,"event":"heal","detail":{}}
+{"ts":1793503373078,"node":"n4","peer":null,"object":null,"event":"heal","detail":{}}
+{"ts":1793503373133,"node":"n4","peer":"n0","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58559","peers":3,"remote":"127.0.0.1:58588"}}
+{"ts":1793503373133,"node":"n3","peer":"n0","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58559","peers":3,"remote":"127.0.0.1:58587"}}
+{"ts":1793503373133,"node":"n2","peer":"n0","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58559","peers":3,"remote":"127.0.0.1:58590"}}
+{"ts":1793503373144,"node":"n1","peer":"n3","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58562","peers":2,"remote":"127.0.0.1:58562"}}
+{"ts":1793503373144,"node":"n0","peer":"n3","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58562","peers":2,"remote":"127.0.0.1:58562"}}
+{"ts":1793503373153,"node":"n0","peer":"n3","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373153,"node":"n3","peer":"n1","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58560","peers":4,"remote":"127.0.0.1:58591"}}
+{"ts":1793503373153,"node":"n2","peer":"n1","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58560","peers":4,"remote":"127.0.0.1:58589"}}
+{"ts":1793503373153,"node":"n4","peer":"n1","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58560","peers":4,"remote":"127.0.0.1:58586"}}
+{"ts":1793503373154,"node":"n3","peer":"n0","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373164,"node":"n1","peer":"n4","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58563","peers":3,"remote":"127.0.0.1:58563"}}
+{"ts":1793503373164,"node":"n0","peer":"n4","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58563","peers":3,"remote":"127.0.0.1:58563"}}
+{"ts":1793503373165,"node":"n3","peer":"n0","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373165,"node":"n3","peer":"n0","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"block_accepted","detail":{"height":3,"outcome":"side_branch","tip_height":4,"txs":2}}
+{"ts":1793503373165,"node":"n3","peer":"n4","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"inv_sent","detail":{}}
+{"ts":1793503373165,"node":"n3","peer":"n1","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"inv_sent","detail":{}}
+{"ts":1793503373165,"node":"n3","peer":"n2","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"inv_sent","detail":{}}
+{"ts":1793503373174,"node":"n0","peer":"n4","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373174,"node":"n1","peer":"n2","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58561","peers":4,"remote":"127.0.0.1:58561"}}
+{"ts":1793503373174,"node":"n0","peer":"n2","object":null,"event":"handshake_complete","detail":{"listen":"127.0.0.1:58561","peers":4,"remote":"127.0.0.1:58561"}}
+{"ts":1793503373175,"node":"n4","peer":"n0","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373175,"node":"n3","peer":"n1","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373175,"node":"n1","peer":"n3","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373175,"node":"n0","peer":"n3","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373175,"node":"n0","peer":"n3","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"orphan_stored","detail":{"missing_parent":"000be8e7"}}
+{"ts":1793503373184,"node":"n4","peer":"n0","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373184,"node":"n0","peer":"n2","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373184,"node":"n2","peer":"n0","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373184,"node":"n4","peer":"n0","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"block_accepted","detail":{"height":3,"outcome":"side_branch","tip_height":4,"txs":2}}
+{"ts":1793503373184,"node":"n4","peer":"n1","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"inv_sent","detail":{}}
+{"ts":1793503373184,"node":"n4","peer":"n2","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"inv_sent","detail":{}}
+{"ts":1793503373184,"node":"n4","peer":"n3","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"inv_sent","detail":{}}
+{"ts":1793503373195,"node":"n4","peer":"n1","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373195,"node":"n1","peer":"n4","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373196,"node":"n1","peer":"n3","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373196,"node":"n2","peer":"n0","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373196,"node":"n2","peer":"n0","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"block_accepted","detail":{"height":3,"outcome":"side_branch","tip_height":4,"txs":2}}
+{"ts":1793503373196,"node":"n2","peer":"n1","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"inv_sent","detail":{}}
+{"ts":1793503373196,"node":"n2","peer":"n4","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"inv_sent","detail":{}}
+{"ts":1793503373197,"node":"n1","peer":"n3","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"orphan_stored","detail":{"missing_parent":"000be8e7"}}
+{"ts":1793503373204,"node":"n1","peer":"n2","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373204,"node":"n2","peer":"n1","object":null,"event":"misbehavior","detail":{"points":10,"reason":"unexpected handshake message","score":10}}
+{"ts":1793503373207,"node":"n3","peer":"n1","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373207,"node":"n3","peer":"n1","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"block_duplicate","detail":{}}
+{"ts":1793503373208,"node":"n0","peer":"n3","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"block_accepted","detail":{"height":3,"outcome":"side_branch","tip_height":3,"txs":2}}
+{"ts":1793503373208,"node":"n0","peer":null,"object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"block_accepted","detail":{"height":4,"outcome":"reorganized","tip_height":4,"txs":1}}
+{"ts":1793503373208,"node":"n0","peer":null,"object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"reorg","detail":{"connected":["000be8e7","000a2f6c"],"disconnected":["00088fce"]}}
+{"ts":1793503373208,"node":"n0","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"mempool_readd","detail":{"reason":"transaction from disconnected block is still valid"}}
+{"ts":1793503373208,"node":"n0","peer":"n2","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"inv_sent","detail":{}}
+{"ts":1793503373208,"node":"n0","peer":"n4","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"inv_sent","detail":{}}
+{"ts":1793503373208,"node":"n0","peer":"n1","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"inv_sent","detail":{}}
+{"ts":1793503373208,"node":"n0","peer":"n3","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373208,"node":"n0","peer":"n2","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373208,"node":"n0","peer":"n4","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373208,"node":"n0","peer":"n2","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"inv_sent","detail":{}}
+{"ts":1793503373208,"node":"n0","peer":"n4","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"inv_sent","detail":{}}
+{"ts":1793503373208,"node":"n0","peer":"n1","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"inv_sent","detail":{}}
+{"ts":1793503373217,"node":"n0","peer":"n4","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373217,"node":"n0","peer":"n4","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"block_duplicate","detail":{}}
+{"ts":1793503373218,"node":"n3","peer":"n0","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503373218,"node":"n2","peer":"n0","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503373218,"node":"n4","peer":"n0","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"getdata_sent","detail":{"kind":"tx"}}
+{"ts":1793503373227,"node":"n4","peer":"n1","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373227,"node":"n4","peer":"n1","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"block_duplicate","detail":{}}
+{"ts":1793503373236,"node":"n1","peer":"n4","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373236,"node":"n1","peer":"n4","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"orphan_stored","detail":{"missing_parent":"000be8e7"}}
+{"ts":1793503373236,"node":"n0","peer":"n2","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373236,"node":"n2","peer":"n1","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373236,"node":"n0","peer":"n2","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"block_duplicate","detail":{}}
+{"ts":1793503373236,"node":"n2","peer":"n1","object":"00088fcea94dc926983708c0570392a76adfc138ed09e0bcc4114c776732f34c","event":"block_duplicate","detail":{}}
+{"ts":1793503373250,"node":"n1","peer":"n3","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"block_accepted","detail":{"height":3,"outcome":"side_branch","tip_height":3,"txs":2}}
+{"ts":1793503373250,"node":"n1","peer":null,"object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"block_accepted","detail":{"height":4,"outcome":"reorganized","tip_height":4,"txs":1}}
+{"ts":1793503373250,"node":"n1","peer":null,"object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"reorg","detail":{"connected":["000be8e7","000a2f6c"],"disconnected":["00088fce"]}}
+{"ts":1793503373250,"node":"n1","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"mempool_readd","detail":{"reason":"transaction from disconnected block is still valid"}}
+{"ts":1793503373250,"node":"n1","peer":"n4","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"inv_sent","detail":{}}
+{"ts":1793503373250,"node":"n1","peer":"n2","object":"000be8e7aeffbf956bfb179da38fbea23e003a580257be18381fce0baf48dc62","event":"inv_sent","detail":{}}
+{"ts":1793503373250,"node":"n1","peer":"n4","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373250,"node":"n1","peer":"n2","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373250,"node":"n1","peer":"n3","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373250,"node":"n1","peer":"n2","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"inv_sent","detail":{}}
+{"ts":1793503373253,"node":"n3","peer":"n0","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503373253,"node":"n3","peer":"n4","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373253,"node":"n3","peer":"n1","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373253,"node":"n3","peer":"n2","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373256,"node":"n1","peer":"n2","object":null,"event":"addr_received","detail":{"known":4,"new":0}}
+{"ts":1793503373256,"node":"n1","peer":"n2","object":"000a2f6c04369756ea8da07a95ff6dbe4e82bfe45da956825cae2fd468e76e98","event":"block_duplicate","detail":{}}
+{"ts":1793503373272,"node":"n4","peer":"n0","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503373272,"node":"n4","peer":"n1","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373272,"node":"n4","peer":"n2","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373272,"node":"n4","peer":"n3","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373282,"node":"n2","peer":"n0","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"tx_accepted","detail":{"mempool":1,"replaced":[]}}
+{"ts":1793503373282,"node":"n2","peer":"n4","object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"inv_sent","detail":{}}
+{"ts":1793503373284,"node":"n1","peer":null,"object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"mined","detail":{"attempts":1524,"fees":15,"height":5,"txs":2}}
+{"ts":1793503373284,"node":"n1","peer":null,"object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"block_accepted","detail":{"height":5,"outcome":"extended","tip_height":5,"txs":2}}
+{"ts":1793503373284,"node":"n1","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"mempool_removed","detail":{"reason":"transaction 23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531 was already applied"}}
+{"ts":1793503373284,"node":"n1","peer":"n4","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373284,"node":"n1","peer":"n0","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373284,"node":"n1","peer":"n2","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373284,"node":"n1","peer":"n3","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373315,"node":"n3","peer":"n1","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503373315,"node":"n0","peer":"n1","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503373315,"node":"n4","peer":"n1","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503373315,"node":"n2","peer":"n1","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"getdata_sent","detail":{"kind":"block"}}
+{"ts":1793503373359,"node":"n0","peer":"n1","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"block_accepted","detail":{"height":5,"outcome":"extended","tip_height":5,"txs":2}}
+{"ts":1793503373359,"node":"n0","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"mempool_removed","detail":{"reason":"transaction 23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531 was already applied"}}
+{"ts":1793503373359,"node":"n0","peer":"n3","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373359,"node":"n0","peer":"n2","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373359,"node":"n0","peer":"n4","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373368,"node":"n3","peer":"n1","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"block_accepted","detail":{"height":5,"outcome":"extended","tip_height":5,"txs":2}}
+{"ts":1793503373369,"node":"n3","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"mempool_removed","detail":{"reason":"transaction 23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531 was already applied"}}
+{"ts":1793503373369,"node":"n3","peer":"n4","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373369,"node":"n3","peer":"n0","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373369,"node":"n3","peer":"n2","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373388,"node":"n4","peer":"n1","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"block_accepted","detail":{"height":5,"outcome":"extended","tip_height":5,"txs":2}}
+{"ts":1793503373388,"node":"n4","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"mempool_removed","detail":{"reason":"transaction 23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531 was already applied"}}
+{"ts":1793503373388,"node":"n4","peer":"n2","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373388,"node":"n4","peer":"n3","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373399,"node":"n2","peer":"n1","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"block_accepted","detail":{"height":5,"outcome":"extended","tip_height":5,"txs":2}}
+{"ts":1793503373399,"node":"n2","peer":null,"object":"23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531","event":"mempool_removed","detail":{"reason":"transaction 23b88d75a85961a0a72a65260479b59f40c674636e7f88e87016edb710071531 was already applied"}}
+{"ts":1793503373399,"node":"n2","peer":"n4","object":"000f6801934835cb1a6281a5dc39ba64e178fcdc3ba27b8888236f1c16b7f169","event":"inv_sent","detail":{}}
+{"ts":1793503373438,"node":"n0","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n0","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n0","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n0","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n1","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n0","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n1","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n0","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n1","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n1","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n2","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n2","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n2","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n2","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n1","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n2","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n0","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n2","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n2","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n1","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n1","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n4","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}
+{"ts":1793503373438,"node":"n1","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n4","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}
+{"ts":1793503373438,"node":"n2","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n0","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n3","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n3","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n3","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n3","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n4","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n4","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnect requested"}}
+{"ts":1793503373438,"node":"n3","peer":"n4","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n4","peer":"n3","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n3","peer":"n0","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}
+{"ts":1793503373438,"node":"n4","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"disconnected by node"}}
+{"ts":1793503373438,"node":"n3","peer":"n2","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}
+{"ts":1793503373438,"node":"n3","peer":"n1","object":null,"event":"peer_disconnected","detail":{"reason":"connection closed"}}

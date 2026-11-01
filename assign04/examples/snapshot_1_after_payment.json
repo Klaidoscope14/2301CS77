@@ -1,0 +1,37 @@
+{
+  "format": "utxo-snapshot-v1",
+  "utxo_count": 2,
+  "total_value": 108,
+  "utxo_commitment": "89c6d1a3299d7b53d4c013bd649261fd82e4b4765892e29dc7f5d03dcce5dbe9",
+  "utxos": [
+    {
+      "outpoint": "2571591bbcb82cb4fe29619d416afe9e30ba98ec0515e3ac51796abb6970e137:0",
+      "output": {
+        "value": 85,
+        "lock": {
+          "type": "p2pkh",
+          "pubkey_hash": "35c24ed38c257ea17158a7bdbeb25bfa8f17cff9"
+        }
+      }
+    },
+    {
+      "outpoint": "2571591bbcb82cb4fe29619d416afe9e30ba98ec0515e3ac51796abb6970e137:1",
+      "output": {
+        "value": 23,
+        "lock": {
+          "type": "p2pkh",
+          "pubkey_hash": "729f78fba7b763f27686160582c04fcf1af07aba"
+        }
+      }
+    }
+  ],
+  "spent": {
+    "ad36d37d1537c4a60b7d85f631773f892bd98f27f133f1f1b4a1dd11f99aec3a:0": "2571591bbcb82cb4fe29619d416afe9e30ba98ec0515e3ac51796abb6970e137",
+    "ad36d37d1537c4a60b7d85f631773f892bd98f27f133f1f1b4a1dd11f99aec3a:1": "2571591bbcb82cb4fe29619d416afe9e30ba98ec0515e3ac51796abb6970e137"
+  },
+  "applied_txids": [
+    "2571591bbcb82cb4fe29619d416afe9e30ba98ec0515e3ac51796abb6970e137",
+    "ad36d37d1537c4a60b7d85f631773f892bd98f27f133f1f1b4a1dd11f99aec3a"
+  ],
+  "max_fee": 10000
+}

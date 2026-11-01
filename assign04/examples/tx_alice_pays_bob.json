@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "inputs": [
+    {
+      "prevout": "ad36d37d1537c4a60b7d85f631773f892bd98f27f133f1f1b4a1dd11f99aec3a:1",
+      "witness": {
+        "pubkey": "e51b2987142679b6c30da66d0e688da44f2c712ae563d56fc80a69449e5ee536",
+        "signature": "c0f04a7beecfc6f561a542bf1aba88e64fcb944caafb84a50c3fc4bd49f7c2632c243cda098055157d511b62c10a6879ee859fcd982316b8edab70aed56c6f0e"
+      }
+    },
+    {
+      "prevout": "ad36d37d1537c4a60b7d85f631773f892bd98f27f133f1f1b4a1dd11f99aec3a:0",
+      "witness": {
+        "pubkey": "e51b2987142679b6c30da66d0e688da44f2c712ae563d56fc80a69449e5ee536",
+        "signature": "886a0afdcd6c41fdb13ae69bc275e3754edded19a255ef5e2c7ce06e65b0462ce3c5d9c44a991b30cff92e228991414cd7c9a4fca76de06de082708488ee730d"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "value": 85,
+      "lock": {
+        "type": "p2pkh",
+        "pubkey_hash": "35c24ed38c257ea17158a7bdbeb25bfa8f17cff9"
+      }
+    },
+    {
+      "value": 23,
+      "lock": {
+        "type": "p2pkh",
+        "pubkey_hash": "729f78fba7b763f27686160582c04fcf1af07aba"
+      }
+    }
+  ],
+  "lock_time": 0
+}

@@ -1,0 +1,33 @@
+{
+  "format": "utxo-snapshot-v1",
+  "utxo_count": 2,
+  "total_value": 110,
+  "utxo_commitment": "eddcafa0aaa657f2eb9e50df92680e3b94c9f63aaa25487c9b4dc38037158bc0",
+  "utxos": [
+    {
+      "outpoint": "ad36d37d1537c4a60b7d85f631773f892bd98f27f133f1f1b4a1dd11f99aec3a:0",
+      "output": {
+        "value": 40,
+        "lock": {
+          "type": "p2pkh",
+          "pubkey_hash": "729f78fba7b763f27686160582c04fcf1af07aba"
+        }
+      }
+    },
+    {
+      "outpoint": "ad36d37d1537c4a60b7d85f631773f892bd98f27f133f1f1b4a1dd11f99aec3a:1",
+      "output": {
+        "value": 70,
+        "lock": {
+          "type": "p2pkh",
+          "pubkey_hash": "729f78fba7b763f27686160582c04fcf1af07aba"
+        }
+      }
+    }
+  ],
+  "spent": {},
+  "applied_txids": [
+    "ad36d37d1537c4a60b7d85f631773f892bd98f27f133f1f1b4a1dd11f99aec3a"
+  ],
+  "max_fee": 10000
+}

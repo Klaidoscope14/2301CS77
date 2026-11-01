@@ -1,0 +1,13 @@
+{
+  "tx": {
+    "version": 1,
+    "network_id": "course-testnet",
+    "sender": "TfTyCgetWqt7epEf33q2FQNTGzozHvtU6p",
+    "recipient": "TvkowRcnzANXud1jZHb9BDzaqSRa1jARiF",
+    "amount_units": 1250000,
+    "nonce": 7,
+    "memo_hash": "2f82e5041bac1ac4fc5145452755b248d3259e4c17b8fa2c54b86fe6931963ba"
+  },
+  "public_key": "245a4fb73f32048db825822d8e3fc39b29687ff4f14f7e0b4f9c795584123079",
+  "signature": "d41de39005e953e7673b0794669dc74bb26c3280b6a8e1fa14d4320324f420a48a2d0242eb94e98b8a8a5fb153161750d098b02f761f0fbc5e508e0f8f148303"
+}

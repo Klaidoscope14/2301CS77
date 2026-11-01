@@ -1,0 +1,75 @@
+1. Starting 5 nodes on 127.0.0.1 (n1..n4 know only n0; per-node latency [10, 30, 50, 20, 40] ms)
+   ✔ peer discovery: every node connected to all 4 others (367 ms)
+   n0  height 0  tip 000e15d5  mempool 0  peers n1,n2,n3,n4          utxo 6803e3b8
+   n1  height 0  tip 000e15d5  mempool 0  peers n0,n2,n3,n4          utxo 6803e3b8
+   n2  height 0  tip 000e15d5  mempool 0  peers n0,n1,n3,n4          utxo 6803e3b8
+   n3  height 0  tip 000e15d5  mempool 0  peers n0,n1,n2,n4          utxo 6803e3b8
+   n4  height 0  tip 000e15d5  mempool 0  peers n0,n1,n2,n3          utxo 6803e3b8
+
+2. Relay: Alice→Bob 1000 (tx fef50c09) submitted at n3; peers learn it via inv → getdata → tx
+   ✔ tx reached every mempool (102 ms)
+   n0 mines block 000dbdaa (height 1) containing the tx
+   ✔ block reached every node and mempools emptied (104 ms)
+
+3. Hostile input against n1 (it must stay responsive)
+   mallory sent 3 malformed JSON frames → score Some(60)
+   repeated handshake message → score Some(70)
+   block with invalid proof of work → n1 replies ["malformed", "malformed", "malformed", "banned"], banned: true
+   mallory reconnects → ["refused"]
+   flooder sent 600 pings in one burst (bucket: 200 burst, 100/s) → ["banned"], banned: true
+   bigframe declared a 100 MiB frame (limit 2097152 bytes) → ["frame_too_large"]
+   silent client never sends version → closed by handshake timeout: true after 5.0s
+   ✔ n1 still relays honest traffic (Bob→Dave tx reached all nodes) (154 ms)
+   ✔ n1 mined block 000a3cfa (height 2) and every node accepted it (155 ms)
+
+4. Partition: {n0,n1} | {n2,n3,n4}
+   ✔ links across the partition dropped (0 ms)
+   side A: Alice→Carol 300 (tx 23b88d75) mined by n0 in block A3 00088fce
+   ✔ n1 follows A3 (104 ms)
+   side B: Bob→Dave 50 (tx 54c44d85) mined by n3 in B3 000be8e7, then n4 mines B4 000a2f6c (more work)
+   ✔ side B agrees on B4 (156 ms)
+   state during the partition (temporary disagreement):
+   n0  height 3  tip 00088fce  mempool 0  peers n1                   utxo c33a6643
+   n1  height 3  tip 00088fce  mempool 0  peers n0                   utxo c33a6643
+   n2  height 4  tip 000a2f6c  mempool 0  peers n3,n4                utxo 9a8d34f5
+   n3  height 4  tip 000a2f6c  mempool 0  peers n2,n4                utxo 9a8d34f5
+   n4  height 4  tip 000a2f6c  mempool 0  peers n2,n3                utxo 9a8d34f5
+
+5. Heal the partition; nodes redial known addresses and exchange tips in the handshake
+   ✔ full mesh restored (103 ms)
+   ✔ all honest nodes converged on B4, the most-work chain (102 ms)
+   ✔ stale-block tx (Alice→Carol) reconsidered: back in every mempool (0 ms)
+   n1 mines block 000f6801 re-confirming the stale transaction
+   ✔ final convergence: same tip and identical UTXO commitment everywhere (153 ms)
+   n0  height 5  tip 000f6801  mempool 0  peers n1,n2,n3,n4          utxo 948b244c
+   n1  height 5  tip 000f6801  mempool 0  peers n0,n2,n3,n4          utxo 948b244c
+   n2  height 5  tip 000f6801  mempool 0  peers n0,n1,n3,n4          utxo 948b244c
+   n3  height 5  tip 000f6801  mempool 0  peers n0,n1,n2,n4          utxo 948b244c
+   n4  height 5  tip 000f6801  mempool 0  peers n0,n1,n2,n3          utxo 948b244c
+   Carol's balance on each node: [300, 300, 300, 300, 300]
+
+Event counts from the structured log:
+   addr_received          32
+   block_accepted         30
+   block_duplicate        6
+   block_rejected         1
+   connection_refused     7
+   getdata_sent           31
+   handshake_complete     35
+   handshake_failed       1
+   heal                   5
+   inv_sent               109
+   malformed_frame        1
+   malformed_message      3
+   mempool_readd          2
+   mempool_removed        20
+   mined                  6
+   misbehavior            88
+   orphan_stored          3
+   partition              5
+   peer_banned            2
+   peer_disconnected      65
+   rate_limited           50
+   reorg                  2
+   started                5
+   tx_accepted            18

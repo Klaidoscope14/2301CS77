@@ -1,0 +1,35 @@
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  HAPPY_ESCROW 0x5FbDB2315678afecb367f032d93F642f64180aa3
+  DISPUTE_ESCROW 0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512
+  buyer 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+  seller 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC
+  arbiter 0x90F79bf6EB2c4f870365E785982E1f101E93b906
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated max fee per gas: 2.000000001 gwei
+Estimated base fee per gas: 1 gwei
+Estimated max priority fee per gas: 0.000000001 gwei
+
+Estimated total gas used for script: 3082909
+
+Estimated amount required: 0.006165818003082909 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /Users/chaitanyasaagar/Desktop/7th Sem/BlockChain/BlockChain_Assignment/2301CS77/assign07/broadcast/Escrow.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /Users/chaitanyasaagar/Desktop/7th Sem/BlockChain/BlockChain_Assignment/2301CS77/assign07/cache/Escrow.s.sol/31337/run-latest.json
+
